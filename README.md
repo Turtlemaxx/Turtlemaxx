@@ -1,8 +1,8 @@
-# yourname
+# Turtlemax
 
-> 16 | developer | [site](https://example.com)
+> 16 | developer | [Website](https://turties.xyz)
 
-building random tools, scripts, and games for fun. mostly into systems programming, scripting, and messing around with linux.
+building useful/random stuff and some slop :) .
 
 ---
 
@@ -15,8 +15,8 @@ building random tools, scripts, and games for fun. mostly into systems programmi
 
 ### Projects
 
-* **[![ProjectName](https://img.shields.io/badge/github-ProjectName-blue?logo=github)](https://github.com/yourhandle/ProjectName)** — short one-liner on what it does
-* **[![ProjectName](https://img.shields.io/badge/github-ProjectName-blue?logo=github)](https://github.com/yourhandle/ProjectName)** — another quick description
+* **[![ProjectName](https://img.shields.io/badge/github-Starlite-blue?logo=github)](https://github.com/Turtlemaxx/Starlite)** — Music Player for mostly local hosting including Home server support.
+* **[![ProjectName](https://img.shields.io/badge/github-Rustplay-blue?logo=github)](https://github.com/Turtlemaxx/Rustplay)** — Airplay server and Airdrop for Windows/Linux PCs.
 
 ### Links
 
